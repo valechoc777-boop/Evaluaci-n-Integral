@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Noticias – Titi´s Bakery</title>
+
+  <!-- FAVICON -->
+  <link rel="icon" type="image/png" href="favicon1.jpg">
+
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+
+  <!-- Tus estilos -->
+  <link rel="stylesheet" href="styles.css">
+
+  <style>
+    /* Footer pegado al final */
+    html, body {
+      height: 100%;
+      margin: 0;
+    }
+
+    body {
+      display: flex;
+      flex-direction: column;
+      min-height: 100vh;
+    }
+
+    main {
+      flex: 1;
+    }
+
+    /* Navbar rojo unificado */
+    .titi-navbar {
+      background-color: #c40000;
+    }
+
+    .titi-navbar .navbar-brand,
+    .titi-navbar .nav-link {
+      color: white !important;
+      font-weight: 500;
+    }
+
+    .titi-navbar .nav-link:hover {
+      color: #ffd6d6 !important;
+    }
+
+    .titi-navbar .navbar-toggler {
+      border-color: white;
+    }
+
+    .titi-navbar .navbar-toggler-icon {
+      filter: invert(1);
+    }
+
+    .titi-navbar .dropdown-menu {
+      background-color: #c40000;
+    }
+
+    .titi-navbar .dropdown-item {
+      color: white;
+    }
+
+    .titi-navbar .dropdown-item:hover {
+      background-color: #a30000;
+      color: #fff;
+    }
+  </style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg fixed-top titi-navbar">
+  <div class="container">
+    <a class="navbar-brand fw-bold" href="index.html">TITI´S BAKERY</a>
+
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="menu">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+        <li class="nav-item"><a class="nav-link" href="nosotros.html">Nosotros</a></li>
+        <li class="nav-item"><a class="nav-link" href="tienda.html">Tienda</a></li>
+        <li class="nav-item"><a class="nav-link" href="contacto.html">Contacto</a></li>
+
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle active" data-bs-toggle="dropdown">
+            Más
+          </a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="blog.html">Blog</a></li>
+            <li><a class="dropdown-item active" href="noticias.html">Noticias</a></li>
+          </ul>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- CONTENIDO PRINCIPAL -->
+<main class="container my-5" style="margin-top: 80px;">
+  <div class="text-center mb-5">
+    <p>ㅤ</p>
+    <h2 style="color: #c1121f;" class="fw-bold">Novedades</h2>
+    <p>ㅤ</p>
+  </div>
+
+  <div class="row">
+
+    <!-- ALERTAS -->
+    <div class="col-md-7">
+      <h5 style="color: #2dc856;" class="fw-bold">Alertas Categorizadas</h5>
+
+      <ul class="nav nav-tabs mb-3">
+        <li class="nav-item">
+          <button class="nav-link active" data-bs-toggle="tab" data-bs-target="#todas">
+            <i class="bi bi-list"></i> Todas (3)
+          </button>
+        </li>
+        <li class="nav-item">
+          <button class="nav-link" data-bs-toggle="tab" data-bs-target="#exito">
+            <i class="bi bi-check-circle text-success"></i> Éxito (1)
+          </button>
+        </li>
+        <li class="nav-item">
+          <button class="nav-link" data-bs-toggle="tab" data-bs-target="#critico">
+            <i class="bi bi-exclamation-triangle text-danger"></i> Crítico (1)
+          </button>
+        </li>
+        <li class="nav-item">
+          <button class="nav-link" data-bs-toggle="tab" data-bs-target="#aviso">
+            <i class="bi bi-exclamation-circle text-warning"></i> Aviso (1)
+          </button>
+        </li>
+      </ul>
+
+      <div class="tab-content border p-3 rounded">
+        <div class="tab-pane fade show active" id="todas">
+          <div class="alert alert-success">
+            <strong>[Éxito]</strong> Nueva colección navideña disponible en tienda.
+          </div>
+          <div class="alert alert-danger">
+            <strong>[Crítico]</strong> Últimos cupos para clases de repostería.
+          </div>
+          <div class="alert alert-warning">
+            <strong>[Aviso]</strong> Pedidos especiales cierran este viernes.
+          </div>
+        </div>
+
+        <div class="tab-pane fade" id="exito">
+          <div class="alert alert-success">
+            <strong>[Éxito]</strong> Nueva colección navideña disponible.
+          </div>
+        </div>
+
+        <div class="tab-pane fade" id="critico">
+          <div class="alert alert-danger">
+            <strong>[Crítico]</strong> Últimos cupos para clases.
+          </div>
+        </div>
+
+        <div class="tab-pane fade" id="aviso">
+          <div class="alert alert-warning">
+            <strong>[Aviso]</strong> Cierre de pedidos especiales.
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- FAQ -->
+    <div class="col-md-5">
+      <h5 style="color: #2dc856;" class="fw-bold">Preguntas Frecuentes</h5>
+
+      <div class="accordion" id="faq">
+        <div class="accordion-item">
+          <h2 class="accordion-header">
+            <button class="accordion-button" data-bs-toggle="collapse" data-bs-target="#q1">
+              ¿Cuándo son las próximas clases?
+            </button>
+          </h2>
+          <div id="q1" class="accordion-collapse collapse show">
+            <div class="accordion-body">
+              Las clases se dictan todos los fines de semana.
+            </div>
+          </div>
+        </div>
+
+        <div class="accordion-item">
+          <h2 class="accordion-header">
+            <button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#q2">
+              ¿Hacen envíos?
+            </button>
+          </h2>
+          <div id="q2" class="accordion-collapse collapse">
+            <div class="accordion-body">
+              Sí, realizamos envíos previa coordinación.
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</main>
+
+<!-- FOOTER -->
+<footer class="bg-dark text-light py-3 mt-auto">
+  <div class="container d-flex justify-content-between align-items-center">
+    <small>Curso de Diseño y Desarrollo Web</small>
+    <small>Evaluación Integral ISIL © 2025-II</small>
+    <div>
+      <i class="bi bi-instagram me-2"></i>
+      <i class="bi bi-youtube me-2"></i>
+      <i class="bi bi-tiktok"></i>
+    </div>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

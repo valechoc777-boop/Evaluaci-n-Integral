@@ -1,0 +1,76 @@
+/* Ajustar tamaño del carrusel */
+#mainCarousel img {
+  height: 900px;          /* puedes probar 400px si lo quieres más pequeño */
+  object-fit: cover;
+}
+
+/* Flechas del carrusel: rojas y más gruesas */
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+  filter: none;                 /* quitamos el invert */
+  background-color: rgb(95, 20, 20);        /* color rojo */
+  width: 4rem;                  /* más grandes */
+  height: 4rem;
+  background-size: 60% 60%;     /* flecha más gruesa */
+  border-radius: 50%;           /* opcional: botón redondo */
+}
+/* NAVBAR ROJO UNIFICADO */
+.titi-navbar {
+  background-color: #c40000; /* rojo fuerte */
+}
+
+.titi-navbar .navbar-brand,
+.titi-navbar .nav-link {
+  color: white !important;
+  font-weight: 500;
+}
+
+.titi-navbar .nav-link:hover {
+  color: #ffd6d6 !important;
+}
+
+.titi-navbar .navbar-toggler {
+  border-color: white;
+}
+
+.titi-navbar .navbar-toggler-icon {
+  filter: invert(1);
+}
+/* Dropdown navbar */
+.titi-navbar .dropdown-menu {
+  background-color: #c40000;
+}
+
+.titi-navbar .dropdown-item {
+  color: white;
+}
+
+.titi-navbar .dropdown-item:hover {
+  background-color: #a30000;
+  color: #fff;
+}
+/* Cambiar color de los precios a rojo */
+.card .btn-primary {
+    color: #fff; /* El color del texto dentro del botón sigue siendo blanco */
+    background-color: #c1121f; /* Rojo intenso */
+    border-color: #c1121f; /* Borde rojo */
+}
+
+/* Si los precios están en algún lugar diferente, como un texto simple */
+.card .text-success {
+    color: #c1121f; /* Cambiar el color a rojo intenso */
+}
+html, body {
+    height: 100%;
+    margin: 0;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh; /* altura mínima igual a la ventana */
+}
+
+main {
+    flex: 1; /* hace que main ocupe todo el espacio disponible */
+}
